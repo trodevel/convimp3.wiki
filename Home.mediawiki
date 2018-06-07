@@ -4,5 +4,5 @@ hello, where is the "wave.h"? I can't find it!
 
 dependencies:
 
-wave - https://github.com/trodevel/wave.git
+wave - https://github.com/trodevel/wave.git<br>
 lameplus - https://github.com/trodevel/lameplus.git
